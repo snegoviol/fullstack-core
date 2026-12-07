@@ -21,6 +21,17 @@
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](#license)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-blue.svg)](#license)
 
+> [!IMPORTANT]  
+> **Archive Notice**
+>
+> This repository is no longer actively maintained and is preserved in its current state for archival, educational, and reference purposes.
+>
+> Originally started as a university assignment, this project gradually evolved beyond its initial academic scope. Rather than simply completing the assignment and leaving the resulting code behind, I decided to develop it further into a structured, production-oriented full-stack application, incorporating architectural patterns, infrastructure integrations, and engineering practices that make it a solid foundation for real-world projects.
+>
+> The repository is now being archived to preserve the completed work in its current form. Rather than continuing to maintain and periodically revise an already completed project, I have decided to direct my development efforts towards other projects.
+>
+> The repository will remain publicly available for anyone interested in exploring its implementation, architectural decisions, and engineering practices. In particular, it may serve as a practical reference for building Python-based full-stack applications, developing server-rendered interfaces with HTMX, implementing session-based authentication and role-based access control, orchestrating background tasks concurrently with Celery, and building reproducible development environments.
+
 <!--    
     ================================================================================================
 -->
